@@ -1,12 +1,49 @@
 # 🧠 StudyAI
 
-[![Live Demo](https://img.shields.io/badge/Demo-Online-success?style=for-the-badge)](https://study-ai.vercel.app)
-[![Backend API](https://img.shields.io/badge/API-Documentation-blue?style=for-the-badge)](https://study-ai-api.onrender.com/docs)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/seu-usuario/study-ai?style=for-the-badge)](https://github.com/seu-usuario/study-ai)
+![License](https://img.shields.io/badge/License-MIT-green)
+![React](https://img.shields.io/badge/React-18+-61DAFB)
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688)
 
-> AI-powered study assistant that generates summaries, flashcards, quizzes, and personalized study plans.
+> Assistente de estudos com Inteligência Artificial que gera resumos, flashcards, questionários e planos de estudo personalizados.
 
-🌐 **Demo:** https://study-ai.vercel.app  
-📚 **Documentação:** https://study-ai-api.onrender.com/docs  
-💻 **Repositório:** https://github.com/seu-usuario/study-ai
+## 🚀 Funcionalidades
+
+- 📄 Resumos automáticos
+- 🧠 Flashcards inteligentes
+- ❓ Geração de quizzes
+- 📅 Planejamento de estudos
+- 🎓 Explicações simplificadas
+- 🏆 Sistema de gamificação
+
+## 📸 Preview
+
+![StudyAI](./screenshots/dashboard.png)
+
+## 🛠️ Tecnologias
+
+- React
+- FastAPI
+- Python
+- PostgreSQL
+- OpenAI API
+- Docker
+
+## 📂 Estrutura
+
+```text
+study-ai/
+├── frontend/
+├── backend/
+├── docs/
+├── screenshots/
+└── README.md
+```
+
+## 🌟 Objetivo
+
+Ajudar estudantes a aprender mais rápido utilizando Inteligência Artificial para automatizar resumos, revisões e organização dos estudos.
+
+## 📄 Licença
+
+MIT License
