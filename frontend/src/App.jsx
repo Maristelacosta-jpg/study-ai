@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useState } from "react";
 
 export default function App() {
@@ -158,6 +159,100 @@ D) Governo
         <h2>Resultado</h2>
         <p>{resultado}</p>
       </div>
+=======
+import "./App.css";
+
+export default function App() {
+  return (
+    <div className="app">
+      <div className="background"></div>
+
+      <nav className="navbar">
+        <h2>🧠 StudyAI</h2>
+
+        <div className="nav-links">
+          <a href="#inicio">Início</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#estatisticas">Resultados</a>
+        </div>
+      </nav>
+
+      <section id="inicio" className="hero">
+        <h1>Transforme seus estudos com IA</h1>
+
+        <p>
+          Gere resumos, flashcards, questionários e planos de estudo
+          personalizados utilizando Inteligência Artificial.
+        </p>
+
+        <button className="cta">
+          Começar Agora
+        </button>
+      </section>
+
+      <section id="recursos" className="cards">
+        <div className="card">
+          <span>📄</span>
+          <h2>Resumos</h2>
+
+          <p>
+            Gere resumos inteligentes a partir de textos,
+            apostilas e artigos.
+          </p>
+        </div>
+
+        <div className="card">
+          <span>🧠</span>
+          <h2>Flashcards</h2>
+
+          <p>
+            Transforme conteúdos em cartões interativos
+            para revisão rápida.
+          </p>
+        </div>
+
+        <div className="card">
+          <span>❓</span>
+          <h2>Quizzes</h2>
+
+          <p>
+            Crie avaliações automáticas para testar
+            seus conhecimentos.
+          </p>
+        </div>
+
+        <div className="card">
+          <span>📅</span>
+          <h2>Plano de Estudos</h2>
+
+          <p>
+            Organize seu aprendizado com cronogramas
+            personalizados.
+          </p>
+        </div>
+      </section>
+
+      <section id="estatisticas" className="stats">
+        <div className="stat-card">
+          <h2>10x</h2>
+          <p>Mais produtividade</p>
+        </div>
+
+        <div className="stat-card">
+          <h2>24h</h2>
+          <p>Disponível para estudar</p>
+        </div>
+
+        <div className="stat-card">
+          <h2>IA</h2>
+          <p>Aprendizagem inteligente</p>
+        </div>
+      </section>
+
+      <footer className="footer">
+        <p>© 2026 StudyAI • Desenvolvido por Maristela Costa</p>
+      </footer>
+>>>>>>> 65aaced (feat: create StudyAI landing page)
     </div>
   );
 }
